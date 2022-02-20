@@ -9,3 +9,5 @@
  3) locate>dll file>injector 
  5) NOTE:open minecraft first
  4) a second to injector 
+### III)Password file zip,rar,... 
+ 1) send a messenger to (https://www.facebook.com/M.E.Gthebackroom)
