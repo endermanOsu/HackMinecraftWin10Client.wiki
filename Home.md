@@ -7,5 +7,5 @@
  1) open NG injector 
  2) open tab developer
  3) locate>dll file>injector 
- 5) note:open minecraft first
+ 5) NOTE:open minecraft first
  4) a second to injector 
